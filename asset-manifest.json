@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/To-do-App-With-Zustand/static/css/main.dc3aff5e.css",
+    "main.js": "/To-do-App-With-Zustand/static/js/main.ff69cf26.js",
+    "static/js/453.eecf238f.chunk.js": "/To-do-App-With-Zustand/static/js/453.eecf238f.chunk.js",
+    "index.html": "/To-do-App-With-Zustand/index.html",
+    "main.dc3aff5e.css.map": "/To-do-App-With-Zustand/static/css/main.dc3aff5e.css.map",
+    "main.ff69cf26.js.map": "/To-do-App-With-Zustand/static/js/main.ff69cf26.js.map",
+    "453.eecf238f.chunk.js.map": "/To-do-App-With-Zustand/static/js/453.eecf238f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dc3aff5e.css",
+    "static/js/main.ff69cf26.js"
+  ]
+}
